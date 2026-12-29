@@ -3,10 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <script>
       if (window.location.hostname !== 'linksaves.com' && window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1') {
         var cleanPath = window.location.pathname.replace(/^\/linksave\/?/, '/') + window.location.search + window.location.hash;
         window.location.replace('https://linksaves.com' + (cleanPath.startsWith('/') ? cleanPath : '/' + cleanPath));
+      } else if (/^\/youtube-(to-mp4|to-mp3|video-downloader)(\/|$)/i.test(window.location.pathname)) {
+        window.location.replace('https://linksaves.com/');
       }
     </script>
     <!-- Google Search Console & AdSense Verification -->
@@ -18,13 +21,13 @@
     <script defer src="https://cloud.umami.is/script.js" data-website-id="916a4956-e32d-4bb9-b4f6-cd49d36f435e"></script>
 
     <!-- SEO Primary Meta Tags -->
-    <title>LinkSave — Social Video Saver &amp; Creator Media Utility</title>
-    <meta name="title" content="LinkSave — Social Video Saver &amp; Creator Media Utility" />
+    <title>LinkSaves — Social Video Saver &amp; Creator Media Utility</title>
+    <meta name="title" content="LinkSaves — Social Video Saver &amp; Creator Media Utility" />
     <meta name="description" content="Free online social media video saver and MP3/MP4 utility for Instagram Reels, TikTok, Facebook, Pinterest, and LinkedIn. Fast, private, and mobile-friendly." />
-    <meta name="author" content="LinkSave" />
+    <meta name="author" content="LinkSaves" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="theme-color" content="#020617" />
-    <meta name="revised" content="2026-10-16" />
+    <meta name="revised" content="2026-12-19" />
     <link rel="canonical" href="https://linksaves.com/" />
 
     <!-- Favicon & PWA Web App Manifest -->
@@ -34,9 +37,9 @@
 
     <!-- Open Graph / Facebook Social Sharing -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="LinkSave" />
+    <meta property="og:site_name" content="LinkSaves" />
     <meta property="og:url" content="https://linksaves.com/" />
-    <meta property="og:title" content="LinkSave — Social Video Saver &amp; Creator Media Utility" />
+    <meta property="og:title" content="LinkSaves — Social Video Saver &amp; Creator Media Utility" />
     <meta property="og:description" content="Free online social media video saver and MP3/MP4 utility for Instagram Reels, TikTok, Facebook, Pinterest, and LinkedIn. Fast, private, and mobile-friendly." />
     <meta property="og:image" content="https://linksaves.com/og-image.png" />
     <meta property="og:image:width" content="1200" />
@@ -46,7 +49,7 @@
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="https://linksaves.com/" />
-    <meta name="twitter:title" content="LinkSave — Social Video Saver &amp; Creator Media Utility" />
+    <meta name="twitter:title" content="LinkSaves — Social Video Saver &amp; Creator Media Utility" />
     <meta name="twitter:description" content="Free online social media video saver and MP3/MP4 utility for Instagram Reels, TikTok, Facebook, Pinterest, and LinkedIn. Fast, private, and mobile-friendly." />
     <meta name="twitter:image" content="https://linksaves.com/og-image.png" />
 
@@ -60,7 +63,7 @@
     {
       "@context": "https://schema.org",
       "@type": "WebApplication",
-      "name": "LinkSave",
+      "name": "LinkSaves",
       "url": "https://linksaves.com/",
       "description": "Free online social media video saver and MP3/MP4 utility for Instagram Reels, TikTok, Facebook, Pinterest, and LinkedIn.",
       "applicationCategory": "MultimediaApplication",
@@ -82,33 +85,33 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Which social platforms does LinkSave support?",
+          "name": "Which social platforms does LinkSaves support?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "LinkSave supports public video and audio archiving for Instagram Reels and Posts, TikTok (without watermark), Facebook public videos, Pinterest video pins, and LinkedIn feed videos."
+            "text": "LinkSaves supports public video and audio archiving for Instagram Reels and Posts, TikTok (without watermark), Facebook public videos, Pinterest video pins, and LinkedIn feed videos."
           }
         },
         {
           "@type": "Question",
-          "name": "Why does LinkSave convert videos to H.264 MP4?",
+          "name": "Why does LinkSaves convert videos to H.264 MP4?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Some social platforms encode clips in AV1 or VP9, which can show Missing codec on Windows Media Player or older iPhones. LinkSave automatically standardizes output to universal H.264 and AAC MP4 so files play everywhere."
+            "text": "Some social platforms encode clips in AV1 or VP9, which can show Missing codec on Windows Media Player or older iPhones. LinkSaves automatically standardizes output to universal H.264 and AAC MP4 so files play everywhere."
           }
         },
         {
           "@type": "Question",
-          "name": "Do I need an account or login to use LinkSave?",
+          "name": "Do I need an account or login to use LinkSaves?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No registration or social media login is required. LinkSave only processes public URLs and does not store your conversion history."
+            "text": "No registration or social media login is required. LinkSaves only processes public URLs and does not store your conversion history."
           }
         }
       ]
     }
     </script>
-    <script type="module" crossorigin src="/assets/main-nNPgJSz0.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/main-DKL3SVjy.css">
+    <script type="module" crossorigin src="/assets/main-CZFvpRwH.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-DjXPVoDP.css">
   </head>
   <body class="bg-slate-950 text-slate-100 font-['Plus_Jakarta_Sans',sans-serif] antialiased selection:bg-blue-500 selection:text-white min-h-screen">
     <!-- Static Pre-rendered HTML inside #app for Search Engine Crawlers & Fast Initial Render -->
@@ -124,7 +127,7 @@
               </div>
               <div>
                 <span class="text-xl font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-100 to-blue-400 bg-clip-text text-transparent">
-                  LinkSave
+                  LinkSaves
                 </span>
                 <span class="block text-[10px] font-semibold text-blue-400/90 tracking-wider uppercase -mt-1">
                   Video Converter
@@ -169,27 +172,68 @@
               </span>
             </h1>
 
-            <p class="mt-6 text-base sm:text-xl text-slate-400 max-w-2xl mx-auto font-normal leading-relaxed">
-              Archive and convert your public social clips from Instagram Reels, TikTok, Facebook, Pinterest, and LinkedIn into universal MP4 video or MP3 audio.
-            </p>
-
-            <div class="mt-6 flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs sm:text-sm font-semibold text-slate-300">
-              <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800">
-                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-                <span>Universal H.264 MP4</span>
-              </div>
-              <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800">
-                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
-                <span>High-Bitrate MP3 Audio</span>
-              </div>
-              <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800">
-                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-purple-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.287 1.288L3 12l5.8 1.9a2 2 0 0 1 1.288 1.287L12 21l1.9-5.8a2 2 0 0 1 1.288-1.287L21 12l-5.8-1.9a2 2 0 0 1-1.288-1.288Z"/></svg>
-                <span>No Account Required</span>
-              </div>
-              <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800">
-                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-blue-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><line x1="12" x2="12.01" y1="18" y2="18"/></svg>
-                <span>Mobile &amp; Desktop Ready</span>
-              </div>
+            <div class="mt-6 flex flex-wrap items-center justify-center gap-2.5 sm:gap-4 text-xs sm:text-sm font-semibold text-slate-200">
+              <a href="https://linksaves.com/instagram-reels-downloader/" class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-pink-500/50 transition-colors">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="ig-static-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#f09433"/>
+                      <stop offset="25%" stop-color="#e6683c"/>
+                      <stop offset="50%" stop-color="#dc2743"/>
+                      <stop offset="75%" stop-color="#cc2366"/>
+                      <stop offset="100%" stop-color="#bc1888"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="24" height="24" rx="6" fill="url(#ig-static-grad)"/>
+                  <rect x="6" y="6" width="12" height="12" rx="3.5" fill="none" stroke="#fff" stroke-width="1.8"/>
+                  <circle cx="12" cy="12" r="2.8" fill="none" stroke="#fff" stroke-width="1.8"/>
+                  <circle cx="15.8" cy="8.2" r="0.9" fill="#fff"/>
+                </svg>
+                <span>Instagram</span>
+              </a>
+              <a href="https://linksaves.com/facebook-video-downloader/" class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-blue-500/50 transition-colors">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="12" fill="#1877F2"/>
+                  <path d="M16.67 15.47l.53-3.47h-3.33V9.75c0-.95.46-1.87 1.96-1.87H17.3V4.92s-1.38-.24-2.7-.24c-2.75 0-4.55 1.67-4.55 4.69V12H7.04v3.47h3.01v8.39a12.1 12.1 0 0 0 3.72 0v-8.39h2.9z" fill="#fff"/>
+                </svg>
+                <span>Facebook</span>
+              </a>
+              <a href="https://linksaves.com/linkedin-video-downloader/" class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-sky-500/50 transition-colors">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect width="24" height="24" rx="4" fill="#0A66C2"/>
+                  <path d="M7.5 19H4.6V9.7h2.9V19zM6.05 8.45a1.68 1.68 0 1 1 0-3.36 1.68 1.68 0 0 1 0 3.36zM19.4 19h-2.9v-4.53c0-1.08-.02-2.47-1.5-2.47-1.51 0-1.74 1.18-1.74 2.39V19h-2.9V9.7h2.78v1.27h.04c.39-.73 1.33-1.5 2.74-1.5 2.93 0 3.48 1.93 3.48 4.44V19z" fill="#fff"/>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://linksaves.com/tiktok-video-downloader-no-watermark/" class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-cyan-400/50 transition-colors">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M16.6 5.82s.51.5 0 0A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z" fill="#25F4EE" transform="translate(-0.7,-0.7)"/>
+                  <path d="M16.6 5.82s.51.5 0 0A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z" fill="#FE2C55" transform="translate(0.7,0.7)"/>
+                  <path d="M16.6 5.82s.51.5 0 0A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z" fill="#fff"/>
+                </svg>
+                <span>TikTok</span>
+              </a>
+              <a href="https://linksaves.com/pinterest-video-downloader/" class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-rose-500/50 transition-colors">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="12" fill="#E60023"/>
+                  <path d="M12.2 5.2C8.3 5.2 6.3 7.8 6.3 10.6c0 1.3.7 2.9 1.8 3.4.2.1.3 0 .3-.2l.3-1.1c0-.1 0-.2-.1-.3-.4-.4-.6-1.1-.6-1.8 0-1.8 1.4-3.5 3.7-3.5 2 0 3.3 1.3 3.3 3.2 0 2.2-1.1 3.7-2.5 3.7-.8 0-1.4-.7-1.2-1.5.2-.9.7-1.9.7-2.6 0-.6-.3-1.1-1-1.1-.8 0-1.4.8-1.4 1.9 0 .7.2 1.2.2 1.2l-1 4.1c-.2 1-.1 2.2 0 2.5 0 .1.1.1.2 0 .1-.1 1.1-1.5 1.4-2.5l.5-1.9c.3.5 1.1.9 1.9.9 2.5 0 4.3-2.3 4.3-5.3 0-2.8-2.4-4.9-5.6-4.9z" fill="#fff"/>
+                </svg>
+                <span>Pinterest</span>
+              </a>
+              <a href="https://linksaves.com/x-video-downloader/" class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-400/60 transition-colors">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect width="24" height="24" rx="5" fill="#000" stroke="#334155" stroke-width="1"/>
+                  <path d="M16.99 5h2.46l-5.37 6.14L20.4 19h-4.95l-3.88-5.07L7.13 19H4.67l5.74-6.56L4.35 5h5.08l3.51 4.64L16.99 5zm-.86 12.56h1.36L8.68 6.36H7.22l8.91 11.2z" fill="#fff"/>
+                </svg>
+                <span>X (Twitter)</span>
+              </a>
+              <a href="https://linksaves.com/snapchat-video-downloader/" class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-yellow-400/60 transition-colors">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect width="24" height="24" rx="5" fill="#FFFC00"/>
+                  <path d="M12 5.2c2.4 0 3.7 1.6 3.7 3.8v1.2c.3-.1.7-.2 1-.1.5.1.8.5.7.9-.1.4-.5.6-1 .8-.3.1-.5.2-.5.4 0 .2.2.5.7.9.8.6 1.6 1 2.2 1.1.3.1.4.3.4.5 0 .3-.3.6-.8.8-.4.2-.8.3-1 .5-.2.2-.2.5-.4.7-.1.2-.4.3-.8.3-.4 0-.9-.1-1.4-.1-.6 0-1 .2-1.5.5-.5.3-1 .6-1.3.6-.3 0-.8-.3-1.3-.6-.5-.3-.9-.5-1.5-.5-.5 0-1 .1-1.4.1-.4 0-.7-.1-.8-.3-.2-.2-.2-.5-.4-.7-.2-.2-.6-.3-1-.5-.5-.2-.8-.5-.8-.8 0-.2.1-.4.4-.5.6-.1 1.4-.5 2.2-1.1.5-.4.7-.7.7-.9 0-.2-.2-.3-.5-.4-.5-.2-.9-.4-1-.8-.1-.4.2-.8.7-.9.3-.1.7 0 1 .1V9c0-2.2 1.3-3.8 3.7-3.8z" fill="#fff" stroke="#000" stroke-width="1.1" stroke-linejoin="round"/>
+                </svg>
+                <span>Snapchat</span>
+              </a>
             </div>
 
             <div class="mt-10">
@@ -204,7 +248,7 @@
                       </div>
                       <div>
                         <h2 class="text-sm sm:text-lg font-extrabold text-white leading-tight flex flex-wrap items-center gap-2">
-                          <span>LinkSave Converter</span>
+                          <span>LinkSaves Converter</span>
                           <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[10px] font-bold">
                             <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
                             <span>Pro Engine Active</span>
@@ -233,15 +277,7 @@
                     <div class="relative w-full h-[200px] sm:h-[185px] rounded-2xl overflow-hidden bg-[#0A0F1D] border border-slate-800 shadow-2xl group transition-all duration-300 ease-in-out">
                       <div class="absolute top-0 left-0 right-0 h-3 bg-gradient-to-b from-[#0A0F1D] to-transparent z-10 pointer-events-none"></div>
 
-                      <iframe
-                        src="https://cnvmp3.com/v55"
-                        title="LinkSave Media Engine"
-                        scrolling="no"
-                        class="w-full border-0 absolute left-0 overflow-hidden iframe-crop"
-                        loading="lazy"
-                        sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups"
-                        allow="clipboard-write; clipboard-read"
-                      ></iframe>
+                      <div class="flex items-center justify-center h-full text-xs text-slate-400">Loading converter...</div>
 
                       <div class="absolute bottom-0 left-0 right-0 h-10 sm:h-12 bg-gradient-to-t from-[#0A0F1D] via-[#0A0F1D]/90 to-transparent z-10 pointer-events-none"></div>
                     </div>
@@ -277,7 +313,7 @@
                               Video blocked in your region or downloading slow?
                             </h3>
                             <p class="text-slate-400 text-[11px] sm:text-xs leading-relaxed mt-0.5">
-                              Bypass YouTube &amp; TikTok geo-blocks and prevent ISP download throttling with NordVPN.
+                              Bypass regional social media blocks and prevent ISP download throttling with NordVPN.
                             </p>
                           </div>
                         </div>
@@ -294,11 +330,11 @@
                       </div>
                     </div>
 
-                    <!-- Install LinkSave as App Banner (<1mb size only) -->
+                    <!-- Install LinkSaves as App Banner (<1mb size only) -->
                     <div class="mt-3 p-4 sm:p-5 rounded-2xl bg-black/70 border border-slate-800 shadow-xl text-left transition-all">
                       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                         <h3 class="text-white font-bold text-sm sm:text-base tracking-tight">
-                          Install LinkSave as App (<span class="text-emerald-400">&lt;1mb</span> size only)
+                          Install LinkSaves as App (<span class="text-emerald-400">&lt;1mb</span> size only)
                         </h3>
                         <button type="button" class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#16a34a] hover:bg-[#15803d] active:scale-95 text-white font-bold text-xs sm:text-sm shadow-md shadow-emerald-900/30 transition-all cursor-pointer shrink-0">
                           Add to Home Screen
@@ -308,7 +344,7 @@
                       <div class="border-t border-slate-800/80 my-3"></div>
 
                       <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
-                        Install LinkSave on your device for instant access, a full-screen experience, and faster loading times without opening your browser.
+                        Install LinkSaves on your device for instant access, a full-screen experience, and faster loading times without opening your browser.
                       </p>
                     </div>
                   </div>
@@ -330,14 +366,14 @@
               How to Download Videos Online in 3 Steps
             </h2>
             <p class="mt-3 text-base text-slate-400 max-w-2xl mx-auto">
-              Follow these simple steps to save your favorite YouTube videos and Shorts to your phone, tablet, or PC.
+              Follow these simple steps to save your favorite Instagram Reels, TikTok, Facebook, Pinterest, and LinkedIn videos to your phone, tablet, or PC.
             </p>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12 text-left">
               <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
                 <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 font-bold flex items-center justify-center text-lg mb-4">1</div>
                 <h3 class="text-lg font-bold text-white">Copy Video URL</h3>
-                <p class="mt-2 text-sm text-slate-400">Copy the URL link of any YouTube video, YouTube Shorts, or supported media from your browser or mobile app.</p>
+                <p class="mt-2 text-sm text-slate-400">Copy the URL link of any Instagram Reel, TikTok, Facebook, Pinterest, or LinkedIn video from your browser or mobile app.</p>
               </div>
               <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
                 <div class="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-400 font-bold flex items-center justify-center text-lg mb-4">2</div>
@@ -372,7 +408,7 @@
         <section id="features" class="py-16 md:py-24 bg-slate-950/70 border-t border-slate-900">
           <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
-              <span class="text-xs font-extrabold uppercase tracking-widest text-blue-400">Why Choose LinkSave</span>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-blue-400">Why Choose LinkSaves</span>
               <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mt-2">
                 Designed for Speed &amp; Simplicity
               </h2>
@@ -387,24 +423,24 @@
                 <p class="mt-2 text-sm text-slate-400">Save videos in original full resolution up to 1080p Full HD, 2K, and 4K without quality loss.</p>
               </article>
               <article class="bg-slate-900/80 border border-slate-800/80 rounded-2xl p-6">
-                <h3 class="text-lg font-bold text-white">YouTube to MP3 320kbps</h3>
-                <p class="mt-2 text-sm text-slate-400">Convert video to MP3 with our free online audio converter and extract high-bitrate 320kbps audio files.</p>
+                <h3 class="text-lg font-bold text-white">Audio Extraction (MP3 320kbps)</h3>
+                <p class="mt-2 text-sm text-slate-400">Convert social video clips to MP3 with our free online audio converter and extract high-bitrate 320kbps audio files.</p>
               </article>
               <article class="bg-slate-900/80 border border-slate-800/80 rounded-2xl p-6">
-                <h3 class="text-lg font-bold text-white">YouTube Shorts Downloader</h3>
-                <p class="mt-2 text-sm text-slate-400">Download your YouTube Shorts and vertical videos in clean Full HD MP4 format with fast speeds.</p>
+                <h3 class="text-lg font-bold text-white">TikTok &amp; Reels Saver</h3>
+                <p class="mt-2 text-sm text-slate-400">Save TikTok clips without watermarks and archive Instagram Reels in universal H.264 MP4 format with fast speeds.</p>
               </article>
               <article class="bg-slate-900/80 border border-slate-800/80 rounded-2xl p-6">
-                <h3 class="text-lg font-bold text-white">YouTube Downloader for Mobile</h3>
+                <h3 class="text-lg font-bold text-white">Mobile-First Video Saver</h3>
                 <p class="mt-2 text-sm text-slate-400">Fully responsive for smartphones—download videos &amp; MP3 seamlessly on iPhone (Safari) and Android (Chrome).</p>
               </article>
               <article class="bg-slate-900/80 border border-slate-800/80 rounded-2xl p-6">
-                <h3 class="text-lg font-bold text-white">Flexible Plans &amp; Instant Access</h3>
-                <p class="mt-2 text-sm text-slate-400">Daily limits on video downloads for standard access, optional subscription plans for unlimited downloads, and no registration required.</p>
+                <h3 class="text-lg font-bold text-white">Free &amp; Instant Access</h3>
+                <p class="mt-2 text-sm text-slate-400">No registration, no software installation, and fast browser-based conversion across desktop and mobile.</p>
               </article>
               <article class="bg-slate-900/80 border border-slate-800/80 rounded-2xl p-6">
                 <h3 class="text-lg font-bold text-white">Safe Offline Backups</h3>
-                <p class="mt-2 text-sm text-slate-400">Easily save your own YouTube videos for offline viewing or backup. No logs stored and no software needed.</p>
+                <p class="mt-2 text-sm text-slate-400">Easily save your own public social clips for offline viewing or backup. No logs stored and no software needed.</p>
               </article>
             </div>
           </div>
@@ -423,7 +459,7 @@
                   Fast &amp; Anonymous Video Downloads
                 </h3>
                 <p class="text-slate-300 text-xs sm:text-sm leading-relaxed max-w-2xl">
-                  Bypass regional video blocks on YouTube &amp; TikTok while preventing ISP download throttling on high-bitrate MP3 and 4K video streams.
+                  Bypass regional video blocks on TikTok &amp; social platforms while preventing ISP download throttling on high-bitrate MP3 and HD video streams.
                 </p>
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
                   <div class="flex items-center gap-2 text-xs text-slate-300">
@@ -466,14 +502,14 @@
           </div>
         </section>
 
-        <!-- About LinkSave (AI RAG & Search Engine Overview) -->
+        <!-- About LinkSaves (AI RAG & Search Engine Overview) -->
         <section id="about-linksave" class="py-16 md:py-20 bg-slate-900/60 border-t border-slate-900">
           <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div class="bg-slate-900/90 border border-blue-500/20 rounded-2xl p-6 sm:p-10 backdrop-blur-sm shadow-xl text-left sm:text-center">
               <span class="text-xs font-extrabold uppercase tracking-widest text-blue-400 block mb-2">Overview</span>
-              <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-4">What is LinkSave?</h2>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-4">What is LinkSaves?</h2>
               <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-3xl mx-auto font-normal">
-                <a href="https://linksaves.com/" class="font-bold text-blue-400 hover:underline">LinkSave</a> is a free, fast online video converter for downloading YouTube videos in HD MP4 quality, converting YouTube audio to high-bitrate 320kbps MP3, and saving YouTube Shorts on mobile and PC without registration or software installation.
+                <a href="https://linksaves.com/" class="font-bold text-blue-400 hover:underline">LinkSaves</a> is a free, fast online social media video saver for downloading public clips from Instagram Reels, TikTok, Facebook, Pinterest, and LinkedIn in universal H.264 MP4 or 320kbps MP3 audio on mobile and PC without registration or software installation.
               </p>
             </div>
           </div>
@@ -487,34 +523,34 @@
                 Frequently Asked Questions
               </h2>
               <p class="mt-3 text-base text-slate-400">
-                Got questions about downloading YouTube videos or MP3 conversion? Here are the answers.
+                Got questions about saving social media videos or MP3 conversion? Here are the answers.
               </p>
             </div>
 
             <div class="space-y-4">
               <details class="bg-slate-900 border border-slate-800 rounded-2xl p-5" open>
-                <summary class="font-bold text-white text-base cursor-pointer">How to use LinkSave as a YouTube to MP3 converter online?</summary>
-                <p class="mt-3 text-sm text-slate-400 leading-relaxed">To convert video to MP3, copy the YouTube video or Shorts link from your browser or mobile app, paste it into the LinkSave search box, and select the MP3 audio format. Our free online audio converter extracts high-quality 320kbps MP3 audio in seconds.</p>
+                <summary class="font-bold text-white text-base cursor-pointer">How to use LinkSaves as an online MP3 audio converter?</summary>
+                <p class="mt-3 text-sm text-slate-400 leading-relaxed">To convert a video to MP3, copy the public link from Instagram, TikTok, Facebook, Pinterest, or LinkedIn, paste it into the LinkSaves search box, and select the MP3 audio format. Our free online audio converter extracts high-quality 320kbps MP3 audio in seconds.</p>
               </details>
               <details class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
-                <summary class="font-bold text-white text-base cursor-pointer">How to convert YouTube to MP4 in 1080p Full HD online?</summary>
-                <p class="mt-3 text-sm text-slate-400 leading-relaxed">Copy the YouTube video URL, paste it into LinkSave, and select MP4 format. You can download videos in original high resolutions including 1080p Full HD, 720p, or 4K with no watermark and zero compression.</p>
+                <summary class="font-bold text-white text-base cursor-pointer">How to save social videos in universal 1080p HD MP4?</summary>
+                <p class="mt-3 text-sm text-slate-400 leading-relaxed">Copy the video URL, paste it into LinkSaves, and select MP4 format. You can download videos in universal H.264/AAC MP4 up to 1080p Full HD with no watermark on supported platforms.</p>
               </details>
               <details class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
-                <summary class="font-bold text-white text-base cursor-pointer">How do I download YouTube Shorts on mobile phones?</summary>
-                <p class="mt-3 text-sm text-slate-400 leading-relaxed">LinkSave is an optimized YouTube video downloader for mobile. On iPhone (Safari) or Android (Chrome), tap Share on any YouTube Shorts video, select "Copy link", paste it into LinkSave, and tap Download.</p>
+                <summary class="font-bold text-white text-base cursor-pointer">How do I save Instagram Reels and TikTok clips on mobile?</summary>
+                <p class="mt-3 text-sm text-slate-400 leading-relaxed">LinkSaves is optimized for mobile browsers. On iPhone (Safari) or Android (Chrome), tap Share on any public Reel or TikTok clip, select "Copy link", paste it into LinkSaves, and tap Download.</p>
               </details>
               <details class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
-                <summary class="font-bold text-white text-base cursor-pointer">Can I save my own YouTube videos for offline backup?</summary>
-                <p class="mt-3 text-sm text-slate-400 leading-relaxed">Yes! Content creators and users can easily save their own YouTube videos and download their YouTube Shorts for offline backup, archiving, or repurposing audio tracks without installing any software.</p>
+                <summary class="font-bold text-white text-base cursor-pointer">Can I save my own social media videos for offline backup?</summary>
+                <p class="mt-3 text-sm text-slate-400 leading-relaxed">Yes! Content creators and users can easily save their own public clips for offline backup, archiving, or repurposing audio tracks without installing any software.</p>
               </details>
               <details class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
-                <summary class="font-bold text-white text-base cursor-pointer">What audio bitrates are supported for YouTube to MP3 conversion?</summary>
-                <p class="mt-3 text-sm text-slate-400 leading-relaxed">LinkSave supports multiple audio bitrates up to 320kbps (studio high fidelity), as well as 256kbps, 192kbps, and 128kbps, giving you the best balance between audio quality and file size.</p>
+                <summary class="font-bold text-white text-base cursor-pointer">What audio bitrates are supported for MP3 conversion?</summary>
+                <p class="mt-3 text-sm text-slate-400 leading-relaxed">LinkSaves supports multiple audio bitrates up to 320kbps (studio high fidelity), as well as 256kbps, 192kbps, and 128kbps, giving you the best balance between audio quality and file size.</p>
               </details>
               <details class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
-                <summary class="font-bold text-white text-base cursor-pointer">Do I need an account or subscription to use LinkSave?</summary>
-                <p class="mt-3 text-sm text-slate-400 leading-relaxed">No registration is required to get started. Standard access includes daily limits on video downloads, with optional subscription plans for unlimited downloads.</p>
+                <summary class="font-bold text-white text-base cursor-pointer">Do I need an account or subscription to use LinkSaves?</summary>
+                <p class="mt-3 text-sm text-slate-400 leading-relaxed">No registration is required to get started. LinkSaves works directly in your browser on desktop and mobile.</p>
               </details>
             </div>
           </div>
@@ -524,7 +560,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12 text-left">
             <div class="space-y-4">
-              <span class="text-xl font-extrabold text-white tracking-tight">LinkSave</span>
+              <span class="text-xl font-extrabold text-white tracking-tight">LinkSaves</span>
               <p class="text-xs text-slate-400 leading-relaxed">
                 Fast and free online video downloader and high-bitrate MP3 audio converter. Safe, browser-based media conversion with no registration and no software installation required.
               </p>
@@ -537,27 +573,24 @@
             <div>
               <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Video Downloaders</h4>
               <ul class="space-y-2 text-xs text-slate-400">
-                <li><a href="https://linksaves.com/youtube-video-downloader/" class="hover:text-white hover:underline transition">YouTube Video Downloader</a></li>
-                <li><a href="https://linksaves.com/youtube-shorts-downloader/" class="hover:text-white hover:underline transition">YouTube Shorts Downloader</a></li>
                 <li><a href="https://linksaves.com/tiktok-video-downloader-no-watermark/" class="hover:text-white hover:underline transition">TikTok Downloader (No Watermark)</a></li>
                 <li><a href="https://linksaves.com/instagram-reels-downloader/" class="hover:text-white hover:underline transition">Instagram Reels Downloader</a></li>
                 <li><a href="https://linksaves.com/facebook-video-downloader/" class="hover:text-white hover:underline transition">Facebook Video Downloader</a></li>
                 <li><a href="https://linksaves.com/pinterest-video-downloader/" class="hover:text-white hover:underline transition">Pinterest Video Downloader</a></li>
                 <li><a href="https://linksaves.com/linkedin-video-downloader/" class="hover:text-white hover:underline transition">LinkedIn Video Downloader</a></li>
+                <li><a href="https://linksaves.com/x-video-downloader/" class="hover:text-white hover:underline transition">X (Twitter) Video Downloader</a></li>
+                <li><a href="https://linksaves.com/snapchat-video-downloader/" class="hover:text-white hover:underline transition">Snapchat Video Downloader</a></li>
               </ul>
             </div>
             <div>
               <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Audio &amp; Converters</h4>
               <ul class="space-y-2 text-xs text-slate-400">
-                <li><a href="https://linksaves.com/youtube-to-mp3/" class="hover:text-white hover:underline transition">YouTube to MP3 (320kbps)</a></li>
-                <li><a href="https://linksaves.com/youtube-to-mp4/" class="hover:text-white hover:underline transition">YouTube to MP4 (1080p HD)</a></li>
-                <li><a href="https://linksaves.com/how-to-download-youtube-videos/" class="hover:text-white hover:underline transition">Download Guide &amp; FAQ</a></li>
               </ul>
             </div>
             <div>
               <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Company &amp; Legal</h4>
               <ul class="space-y-2 text-xs text-slate-400">
-                <li><a href="https://linksaves.com/about/" class="hover:text-white hover:underline transition">About LinkSave</a></li>
+                <li><a href="https://linksaves.com/about/" class="hover:text-white hover:underline transition">About LinkSaves</a></li>
                 <li><a href="https://linksaves.com/contact/" class="hover:text-white hover:underline transition">Contact &amp; DMCA Inquiries</a></li>
                 <li><a href="https://linksaves.com/privacy-policy/" class="hover:text-white hover:underline transition">Privacy Policy</a></li>
                 <li><a href="https://linksaves.com/terms/" class="hover:text-white hover:underline transition">Terms of Service</a></li>
@@ -565,7 +598,7 @@
             </div>
           </div>
           <div class="pt-8 border-t border-slate-900 text-center text-xs text-slate-500">
-            <p>&copy; 2026 LinkSave. All rights reserved. Free Online Video Downloader &amp; MP3 Converter.</p>
+            <p>&copy; 2026 LinkSaves. All rights reserved. Free Online Video Downloader &amp; MP3 Converter.</p>
           </div>
         </div>
       </footer>
@@ -574,7 +607,7 @@
     <noscript>
       <div style="background:#020617; color:#f8fafc; padding:20px; text-align:center; font-family:sans-serif;">
         <h2>JavaScript is disabled in your browser.</h2>
-        <p>LinkSave offers a free online YouTube Video Downloader and MP3 / MP4 converter. Please enable JavaScript to interactively download videos and audio.</p>
+        <p>LinkSaves offers a free online Social Media Video Saver and MP3 / MP4 converter. Please enable JavaScript to interactively download videos and audio.</p>
       </div>
     </noscript>
 
